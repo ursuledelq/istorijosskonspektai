@@ -33,17 +33,30 @@
 
   color: var(--ink);
 
-  background:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px),
-    radial-gradient(circle at 20% 10%, rgba(255,255,255,.25), transparent 35%),
-    linear-gradient(180deg, #7f98b4, var(--bg));
+  background-color: #101820;
+  background-image:
+    linear-gradient(
+      rgba(10, 18, 22, 0.72),
+      rgba(10, 18, 22, 0.82)
+    ),
+    url("https://i.pinimg.com/originals/93/c5/9f/93c59fb55f3fdc378385274a6fcef7d5.gif");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
 
-  background-size: 22px 22px, 22px 22px, auto, auto;
-  background-attachment: fixed, fixed, fixed, fixed;
 
-  position: relative;
-  overflow-x:hidden;
+.window {
+  background: #19242A;
+  border-color: #52635A;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.65),
+    0 0 24px rgba(80, 150, 110, 0.10);
+}
+
+body::before {
+  opacity: 0.20;
 }
 
 
@@ -774,33 +787,7 @@ figure.blog-figure{
   opacity: .35;
   filter: grayscale(0.6);
 }
-    body {
-  background-color: #101820;
-  background-image:
-    linear-gradient(
-      rgba(10, 18, 22, 0.68),
-      rgba(10, 18, 22, 0.82)
-    ),
-    url("https://i.pinimg.com/originals/93/c5/9f/93c59fb55f3fdc378385274a6fcef7d5.gif");
 
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-  background-repeat: no-repeat;
-}
-
-
-.window {
-  background: #19242A;
-  border-color: #52635A;
-  box-shadow:
-    0 20px 60px rgba(0,0,0,.65),
-    0 0 24px rgba(80,150,110,.10);
-}
-
-
-body::before {
-  opacity: .20;
 }
   </style>
 </head>
@@ -879,7 +866,7 @@ body::before {
         <div class="authors-panel" aria-label="System Panel authors">
   <div class="ah">
     <span>Authors</span>
-    <span style="font-size:12px; font-weight:900; opacity:.9;"> {5} results</span>
+    <span style="font-size:12px; font-weight:900; opacity:.9;"> {7} results</span>
   </div>
 
   <div class="author-list">
